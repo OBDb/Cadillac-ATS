@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211A1
+test_cases:
+- expected_values:
+    ATS_RUNTM_7E0: 0
+  response: 7E8056211A10000
+- expected_values:
+    ATS_RUNTM_7E0: 252
+  response: 7E8056211A100FC
+- expected_values:
+    ATS_RUNTM_7E0: 279
+  response: 7E8056211A10117
