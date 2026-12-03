@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22000D
+test_cases:
+- expected_values:
+    ATS_VSS_7E0: 22
+  response: '7E8 04 62 00 0D 16 '
+- expected_values:
+    ATS_VSS_7E0: 61
+  response: '7E8 04 62 00 0D 3D '
+- expected_values:
+    ATS_VSS_7E0: 0
+  response: 7E80462000D00
+- expected_values:
+    ATS_VSS_7E0: 74
+  response: 7E80462000D4A

@@ -1,0 +1,14 @@
+command_id: 7E0.012F
+test_cases:
+- expected_values:
+    FLI: 71.76471
+  response: 7E803412FB7
+- expected_values:
+    FLI: 74.90196
+  response: 7E803412FBF
+- expected_values:
+    FLI: 82.35294
+  response: 7E803412FD2
+- expected_values:
+    FLI: 85.4902
+  response: 7E803412FDA
